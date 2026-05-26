@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/grace/Documents/system_design/ticketmaster/kandy_events /Users/grace/Documents/system_design/ticketmaster/tickets)",
+      "Bash(sudo lsof -i :5432)",
+      "Bash(docker compose *)"
+    ],
+    "additionalDirectories": [
+      "/Users/grace/Documents/system_design/ticketmaster"
+    ]
+  }
+}
